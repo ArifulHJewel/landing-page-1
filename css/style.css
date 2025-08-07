@@ -1,0 +1,224 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+body{
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+.layout {
+    background-color: rgb(237, 241, 241);
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 100px 100px 30px;
+    box-sizing: border-box;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1{
+    margin: 0;
+    font-size: 50px;
+    font-weight: 700;
+    max-width: 600px;
+    text-align: center;
+    line-height: 50px;
+    text-shadow: 4px 2px 3px #d3d3d3;
+
+}
+
+.review {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    align-items: center;
+}
+.review img{
+    width: 20px;
+}
+
+.review span {
+    font-weight: 600;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+h6{
+    margin: 0;
+    color: rgb(245, 2, 2);
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+p{
+    font-size: 24px;
+    line-height: 30px;
+    text-align: center;
+}
+
+.btn1 {
+    background-color: rgb(87, 153, 253);
+    width: 100%;
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 100px;
+    font-weight: 700;
+    border-radius: 6px;
+
+}
+
+.Trustpilot{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.Trustpilot span{
+    font-weight: 500;
+    font-size: 18px;
+}
+.Trustpilot img{
+    max-width: 180px;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 800;
+    text-shadow: 4px 2px 3px #d3d3d3;
+    margin: 0;
+    text-align: center;
+}
+
+h4{
+    margin: 0;
+    font-size: 22px;
+    max-width: 420px;
+    text-align: center;
+
+}
+
+h5{
+    @import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+    font-size: 60px;
+    text-align: center;
+    margin: 0;
+    font-family: "Anton", sans-serif;
+}
+em{
+    font-size: 20px;
+    margin: 0;
+}
+.certification img{
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.btnlayout{
+  background-color: rgb(237, 241, 241);
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 100px 100px 30px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.btnlayout a{
+    background: #0a50c9;
+    background: linear-gradient(0deg, rgba(10, 80, 201, 1) 0%, rgba(0, 212, 255, 1) 100%);
+    width: 100%;
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    text-align: center;
+    padding: 20px 100px;
+    font-weight: 700;
+    border-radius: 6px;
+    margin-top: 0;
+
+}
+
+.badge{
+    display: flex;
+    gap: 30px;
+    max-width: 600px;
+    align-items: center;
+
+}
+.badge img{
+    max-width: 100px;
+}
+.badge span{
+    font-size: 27px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.banner1{
+    max-width: 600px;
+    border-radius: 8px;
+    align-items: center;
+    margin-left: 100px;
+    padding: 30px 0px;
+}
+.btn2{
+    background-color: rgb(87, 153, 253);
+    width: 100%;
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 100px;
+    font-weight: 700;
+    border-radius: 6px;
+    align-items: center;
+    margin-left: 80px;
+
+}
+.strong{
+    margin-top: 20px;
+}
+
+.feedback{
+    display: flex;
+
+
+}
+.customer{
+max-width: 100px;
+aspect-ratio: 1/1;
+
+.customer img{
+    border-radius: 100%;
+    aspect-ratio: 1/1;
+}
+}
+
+.feedbackbox{}
+.feedbackbox .feedbackcontent{
+    background-color: #ffffff;
+}
+.feedbackbox .feedbackcontent h3{}
+.feedbackbox .feedbackcontent p{}
